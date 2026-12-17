@@ -1,70 +1,113 @@
 # Changelog
 
-Changes to *Steam Link on Apple TV — 1440p Remote Play Setup Guide*. Entries use dated revision identifiers and the Added, Changed and Fixed categories from Keep a Changelog. Dates use YYYY-MM-DD. [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
+This changelog follows [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/).
+The Steam Link guide uses numbered revisions. The expanded R22 keeps the original page references.
 
-## R21 — 2026-12-06
-
-### Added
-
-- Added Apple TV app installation and controller pairing to the first-connection procedure. The performance graph instructions cover its on-screen toggle and supported shortcuts.
-- Added a live IPv4 peer check and broader searches for Steam connection, resolution, frame-rate and loss fields. The log commands handle paths containing spaces or embedded newlines.
-- Added references for tvOS controller pairing, historical Steam log fields and the `ip route get` lookup. The bibliography contains 28 numbered sources.
-
-### Changed
-
-- Updated the printable record and test procedure to capture the measurement stage, units, observation window, crop or bars and HDMI refresh. A fallback configuration receives its own outcome.
-- Gave each of the eight tvOS Steam Link releases its own version-to-change row. Restored the dated tvOS release distinction for first-generation Apple TV 4K.
-- Added precise subsection destinations for troubleshooting and diagnostics. The contents, link descriptions and source-navigation instructions now follow the reader’s path through the document.
+## Reading order - 2026-12-17
 
 ### Fixed
 
-- Distinguished the kernel’s route prediction from an observed Steam peer. The guide documents what a matching socket, an unconnected UDP socket and a missing peer can establish.
-- Distinguished host capture rate, stream dimensions and client delivery. The worksheet preserves loss percentages as displayed and uses differences only for cumulative counts in one uninterrupted session.
-- Indexed tagged table headers and assigned their row or column scope. Tagged the four command blocks as code and aligned the contents page’s reading order with its printed order.
+- Placed the last three contents entries and five explanatory notes before the page footers in copied text. Marked the running titles and page numbers as headers and footers. Removed a duplicate empty tag from the results table.
 
-**Release PDF** · 17 pages · 163,341 bytes · SHA-256 `0ab32bae0fbfe57afdf3d7672ae35d7f46dddf93f820236c5d4ea449ce0de931`
-
-## R20 — 2026-12-06
-
-### Added
-
-- Added a diagram of the host desktop, requested stream and HDMI output, with the evidence to check for each.
-- Added first-pairing instructions and a full-page printable session record with the run time, duration, configuration, observations, outcome and rollback choice together.
-- Added four numbered references covering Valve’s general port table, the BenQ display, Valve’s Apple app setup and the fish `path` command. The source list now spans S01–S25.
-- Added source, copyright and CC BY 4.0 attribution to the standalone PDF, with descriptive link annotations and embedded rights metadata.
+## R22 trial results and diagnostics - 2026-12-16
 
 ### Changed
 
-- Expanded the guide from 14 to 17 US Letter pages. Gave host diagnostics and sources two pages each. Increased the type size for commands and source addresses. Kept the original 12 numbered sections, five Apple TV model numbers and S01–S21 identifier assignments.
-- Distinguished dated owner observations from published releases and installed software. Updated the Apple HDMI, Sony, ASUS hardware and ASUS firmware reference links.
-- Reworked the bitrate ladder, codec comparison and 1080p fallback so each run records the changed setting, the observation window, the actual codec and any coupled change in capture size.
-- Reorganized the README around setup, tuning and verification. The distribution contains four files.
+- Revised the quick start to identify the Ethernet requirement and point to the trial criteria. Set the text on page 12 to copy in row order.
+- Replaced the blank session record on [page 12](Steam_Link_Apple_TV_1440p.pdf#page=12) with 13 interpretation notes and an example of a 1080p stream displayed at 4K. Updated the shortcuts and the worked comparison on page 20.
+- Added a visible fallback for a failed IPv4 route lookup on [page 14](Steam_Link_Apple_TV_1440p.pdf#page=14).
+- Distinguished the 6 GHz security setting from the third-generation Apple TV’s 5 GHz trial.
+- Clarified when to refresh the client address and why total interface traffic can exceed the configured video bitrate.
+- Checked the diagnostic blocks on three fish versions. Kept the worked examples separate from observations of the owner’s equipment.
+
+## [R22 expanded guide](Steam_Link_Apple_TV_1440p.pdf) - 2026-12-16
+
+### Added
+
+- Extended the guide to 20 pages with examples for [picture framing](Steam_Link_Apple_TV_1440p.pdf#page=18), [controller and audio delay](Steam_Link_Apple_TV_1440p.pdf#page=19) and [comparing bitrate caps](Steam_Link_Apple_TV_1440p.pdf#page=20).
+- Added a 59.94 fps timing example and [display checks](README.md#isolate-a-display-or-network-fault) for the BenQ’s two-input mode.
+- Explained how [host traffic](README.md#interpret-the-network-readings) can exceed the configured stream bitrate.
+
+### Changed
+
+- Separated installed software from Apple, ASUS and Valve release records.
+- Updated the [wired and wireless comparison](README.md#confirm-which-connection-is-in-use) to recheck the Apple TV address after each switch.
+- Extended package verification to the changelog and license.
 
 ### Fixed
 
-- Corrected the baseline verification instructions. The Steam Link menu supplies the configured cap, session statistics or logs supply delivered dimensions and active codec, and the Sony input reports the HDMI signal.
-- Replaced the original multi-gigabit speed expectation with a route-specific link check. Reconciled Valve’s Remote Play port list with its broader local UDP range and documented the limits of socket inspection.
-- Qualified AV1, HDR, refresh-rate and Pyrowave claims by model, app version, output mode and evidence. Removed the inference that a change to the Linux Steam Runtime established Pyrowave availability on the installed build.
-- Moved experimental Pyrowave out of the 40 Mbit/s conventional comparison. The new procedure uses Valve’s wired reference, a valid manual cap and a comparable conventional run when available.
-- Corrected Sony Game mode guidance for the listed Google TV and Android TV groups.
-- Updated the fish diagnostics to select the route to the Apple TV, handle unavailable link speed, filter sockets by local port and protocol, and deduplicate readable native and Flatpak streaming logs.
+- Restored host Wi-Fi channel width to the session record. Clarified which link the Linux speed reading describes and how to interpret empty peer results and duplicate logs.
 
-**Release PDF** · 17 pages · 155,519 bytes · SHA-256 `1e1a6e42a6ce9a94f6beebaa4e4d5debdfb46514d48087beae89663e037fc216`
-
-## R19 — 2026-12-03
+## R22 - 2026-12-15
 
 ### Added
 
-- Packaged the R19 PDF with the README, changelog and CC BY 4.0 license on 2026-12-04.
+- Added four copyable diagnostic blocks, a session record and examples for trusted pairing, two wireless hops, controller access and frame loss.
+- Added navigation shortcuts and guidance on removing identifiers from diagnostic output.
 
 ### Changed
 
-- Superseded R18 on the same date. The edition recorded a check of 21 sources and retained the S01–S21 identifiers.
-- Recorded the release references available to the R19 editor, including Steam Link 1.4.5, tvOS 27.2.1, the November 11 stable Steam client and the October 12 RT-BE92U firmware.
-- Kept installation observations provisional pending a completed acceptance record. R19 reported no hardware measurements.
+- Distinguished the tvOS 27.3 release for second-generation and newer Apple TV 4K models from the first-generation release and the App Store minimum of tvOS 15.
+- Specified the initial preset, codec and Pyrowave setting. Restored the check for recurring drops and timing spikes.
 
-**Release PDF** · 14 pages · 358,686 bytes · SHA-256 `8191683e2a1f46cdc0671f5949662cab5ab20d0c754385d09ce98c8ee019cd1b`
+### Fixed
 
-## R18 — 2026-12-03
+- Gave measured failures priority over missing readings. Kept 1080p fallback scores separate.
+- Restored capture and framing fields. Clarified Steam log paths and handled missing or invalid host speed readings.
 
-R19 identifies R18 as its predecessor. The supplied history gives no additional R18 change details or entries for earlier revisions.
+## [R21](https://github.com/ryanmusante/pc-to-tv-game-streaming-1440p/blob/4a02b07ccbaf30c873ca81d42e758fd4643c3167/Steam_Link_Apple_TV_1440p.pdf) - 2026-12-06
+
+### Added
+
+- Added app installation, controller pairing, performance graph controls and live IPv4 peer checks.
+- Extended the bibliography to 28 sources and listed the changes in eight tvOS Steam Link releases.
+
+### Changed
+
+- Recorded measurement stage, units, time window, framing and HDMI refresh. Expanded log searches to handle spaces and line breaks in paths.
+
+### Fixed
+
+- Separated route predictions from observed peers and host capture from client delivery. Limited counter subtraction to one uninterrupted session.
+- Corrected table headers, code tags and contents reading order.
+
+## R20 - 2026-12-06
+
+### Added
+
+- Expanded the guide from 14 to 17 pages with a display diagram, pairing instructions, a printable session record, sources S22–S25 and CC BY 4.0 attribution.
+
+### Changed
+
+- Separated requested bitrate, observed stream dimensions and HDMI output. Recorded codec and capture changes for each trial.
+- Qualified AV1, HDR and refresh-rate guidance by model and software version. Kept experimental Pyrowave outside the conventional 40 Mbit/s comparison.
+
+### Fixed
+
+- Checked the route to the Apple TV, distinguished Valve’s port lists and removed duplicate native and Flatpak log results.
+- Corrected Sony Game mode instructions for Google TV and Android TV.
+
+## [R19](https://github.com/ryanmusante/pc-to-tv-game-streaming-1440p/blob/5356d2b50330e5dcfc39277c229a13829322306f/Steam_Link_Apple_TV_1440p.pdf) - 2026-12-03
+
+### Added
+
+- Packaged the guide, README, changelog and CC BY 4.0 license on 2026-12-04.
+
+### Changed
+
+- Retained S01–S21 and recorded Steam Link 1.4.5, tvOS 27.2.1, the November 11 Steam client and the October 12 RT-BE92U firmware. Hardware measurements remained pending.
+
+## R18 - 2026-12-03
+
+R19 identifies R18 as its predecessor. No earlier change details survive in the supplied history.
+
+## Archived PDF checksums
+
+Use the [current verification instructions](README.md#verify-the-edition) for the expanded guide. These SHA-256 values identify earlier PDFs.
+
+| Revision | Pages | Bytes | SHA-256 |
+| --- | ---: | ---: | --- |
+| Original R22 | 17 | 228,848 | `3d1a2928c9203a1fc3f2ef0b81040aa4a391d795823f42afd648e4f9572f1580` |
+| R21 | 17 | 163,341 | `0ab32bae0fbfe57afdf3d7672ae35d7f46dddf93f820236c5d4ea449ce0de931` |
+| R20 | 17 | 155,519 | `1e1a6e42a6ce9a94f6beebaa4e4d5debdfb46514d48087beae89663e037fc216` |
+| R19 | 14 | 358,686 | `8191683e2a1f46cdc0671f5949662cab5ab20d0c754385d09ce98c8ee019cd1b` |
